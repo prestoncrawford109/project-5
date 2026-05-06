@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - TechGear Store</title>
+    <link rel="stylesheet" href="css/project5.css">
+</head>
+<body>
+    <header>
+        <h1>TechGear Store</h1>
+        <nav aria-label="Main navigation">
+            <a href="product.html">Select Product</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="delivery.html">Delivery</a>
+            <a href="payment.html">Payment</a>
+            <a href="confirm.html">Confirmation</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Payment Information</h2>
+
+        <!-- Payment Summary Section -->
+        <div class="payment-summary">
+            <h3>Order Summary</h3>
+            <div class="cart-summary">
+                <div class="cart-summary-item">
+                    <span>Subtotal:</span>
+                    <span>$1,648.97</span>
+                </div>
+                <div class="cart-summary-item">
+                    <span>Delivery Cost:</span>
+                    <span>$0.00 (Free Delivery)</span>
+                </div>
+                <div class="cart-summary-item">
+                    <span>Tax (8%):</span>
+                    <span>$131.92</span>
+                </div>
+                <div class="cart-summary-item">
+                    <span>Total Amount:</span>
+                    <span>$1,780.89</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Payment Form -->
+        <section class="payment-form-section">
+            <h3>Enter Payment Details</h3>
+            <form name="payment" action="confirm.html" method="GET">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="card-type" class="required">Card Type</label>
+                        <select id="card-type" name="card-type" required aria-required="true">
+                            <option value="">-- Select Card Type --</option>
+                            <option value="visa">Visa</option>
+                            <option value="mastercard">Mastercard</option>
+                            <option value="amex">American Express</option>
+                            <option value="discover">Discover</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cardholder-name" class="required">Cardholder Name</label>
+                        <input 
+                            type="text" 
+                            id="cardholder-name" 
+                            name="cardholder-name" 
+                            required
+                            placeholder="John Doe (as shown on card)"
+                            pattern="[A-Za-z\s]+"
+                            title="Please enter name as shown on card"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="card-number" class="required">Card Number</label>
+                        <input 
+                            type="text" 
+                            id="card-number" 
+                            name="card-number" 
+                            required
+                            placeholder="1234 5678 9012 3456"
+                            pattern="[0-9\s]{13,19}"
+                            maxlength="19"
+                            title="Please enter a valid card number (13-16 digits)"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="expiration-date" class="required">Expiration Date</label>
+                        <input 
+                            type="text" 
+                            id="expiration-date" 
+                            name="expiration-date" 
+                            required
+                            placeholder="MM/YYYY"
+                            pattern="(0[1-9]|1[0-2])\/[0-9]{4}"
+                            maxlength="7"
+                            title="Please enter date in MM/YYYY format"
+                            aria-required="true"
+                            aria-describedby="expiration-help">
+                        <small id="expiration-help" style="font-size: 0.85rem; color: #666;">Format: MM/YYYY</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cvv" class="required">Security Code (CVV)</label>
+                        <input 
+                            type="text" 
+                            id="cvv" 
+                            name="cvv" 
+                            required
+                            placeholder="123"
+                            pattern="[0-9]{3,4}"
+                            maxlength="4"
+                            title="Please enter 3 or 4 digit security code"
+                            aria-required="true"
+                            aria-describedby="cvv-help">
+                        <small id="cvv-help" style="font-size: 0.85rem; color: #666;">3 or 4 digits on back of card</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="billing-zip-payment" class="required">Billing ZIP Code</label>
+                        <input 
+                            type="text" 
+                            id="billing-zip-payment" 
+                            name="billing-zip-payment" 
+                            required
+                            pattern="[0-9]{5}"
+                            placeholder="12345"
+                            maxlength="5"
+                            title="Please enter a 5-digit ZIP code"
+                            aria-required="true">
+                    </div>
+
+                    <div class="form-group-full">
+                        <div class="checkbox-group">
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    id="save-card" 
+                                    name="save-card">
+                                Save this card for future purchases (secure encryption)
+                            </label>
+                            <label>
+                                <input 
+                                    type="checkbox" 
+                                    id="terms" 
+                                    name="terms" 
+                                    required
+                                    aria-required="true">
+                                I agree to the Terms and Conditions and Privacy Policy *
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background-color: #f0f7ff; padding: 1rem; border-radius: 5px; margin: 1.5rem 0;">
+                    <p style="margin: 0; color: #0066cc;"><strong>🔒 Secure Payment</strong></p>
+                    <p style="margin: 0.5rem 0 0 0; font-size: 0.9rem; color: #666;">Your payment information is encrypted and secure. We never store your complete card details.</p>
+                </div>
+
+                <p style="margin: 1rem 0; color: #666;"><em>* Required fields</em></p>
+
+                <div class="button-group">
+                    <input type="submit" value="Complete Purchase">
+                    <input type="reset" value="Clear">
+                </div>
+            </form>
+        </section>
+
+        <section style="margin-top: 2rem; padding: 1.5rem; background-color: #f9f9f9; border-radius: 10px;">
+            <h3>Accepted Payment Methods</h3>
+            <p style="font-size: 2rem;">💳 Visa | Mastercard | Amex | Discover</p>
+            <p style="color: #666; margin-top: 0.5rem;">We accept all major credit and debit cards</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">📘</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">🐦</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">📷</a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@techgearstore.com" style="color: white;">info@techgearstore.com</a></p>
+                <p>Phone: <a href="tel:+19185551234" style="color: white;">+1 (918) 555-1234</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

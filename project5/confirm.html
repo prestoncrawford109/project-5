@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - TechGear Store</title>
+    <link rel="stylesheet" href="css/project5.css">
+</head>
+<body>
+    <header>
+        <h1>TechGear Store</h1>
+        <nav aria-label="Main navigation">
+            <a href="product.html">Select Product</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="delivery.html">Delivery</a>
+            <a href="payment.html">Payment</a>
+            <a href="confirm.html">Confirmation</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="confirmation-message">
+            <h2>✓ Order Confirmed!</h2>
+            <p>Thank you for your purchase. Your order has been successfully placed.</p>
+            <p><strong>Order Number:</strong> #TG-2026-14589</p>
+            <p><strong>Order Date:</strong> February 15, 2026</p>
+        </div>
+
+        <div class="order-details">
+            <h2>Order Details</h2>
+
+            <!-- Purchased Items Section -->
+            <div class="order-section">
+                <h3>Items Purchased</h3>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr style="background-color: #667eea; color: white;">
+                            <th style="padding: 0.75rem; text-align: left;">Item</th>
+                            <th style="padding: 0.75rem; text-align: center;">Quantity</th>
+                            <th style="padding: 0.75rem; text-align: right;">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 0.75rem;">
+                                <strong>Premium Laptop Pro 15</strong><br>
+                                <small>Space Gray | Intel Core i7 | 16GB RAM | 512GB SSD<br>
+                                15-inch Display | Dedicated Graphics<br>
+                                Features: Backlit Keyboard, Touchscreen Display</small>
+                            </td>
+                            <td style="padding: 0.75rem; text-align: center;">1</td>
+                            <td style="padding: 0.75rem; text-align: right;">$1,449.00</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 0.75rem;">
+                                <strong>Ergonomic Wireless Mouse</strong><br>
+                                <small>Black | Bluetooth 5.0 | Adjustable DPI up to 4000<br>
+                                Ergonomic design with programmable buttons</small>
+                            </td>
+                            <td style="padding: 0.75rem; text-align: center;">1</td>
+                            <td style="padding: 0.75rem; text-align: right;">$79.99</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid #ddd;">
+                            <td style="padding: 0.75rem;">
+                                <strong>Premium USB-C Hub</strong><br>
+                                <small>7-in-1 Multiport | HDMI, USB 3.0 (x3), SD Card Reader<br>
+                                Supports 4K @ 60Hz | Aluminum alloy construction</small>
+                            </td>
+                            <td style="padding: 0.75rem; text-align: center;">2</td>
+                            <td style="padding: 0.75rem; text-align: right;">$119.98</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Delivery Information Section -->
+            <div class="order-section">
+                <h3>Delivery Information</h3>
+                <p><strong>Delivery Method:</strong> Free Standard Delivery (5-7 business days)</p>
+                <p><strong>Estimated Delivery Date:</strong> February 19-21, 2026</p>
+                <p><strong>Delivery Address:</strong><br>
+                John Doe<br>
+                456 Oak Avenue<br>
+                Los Angeles, CA 90001<br>
+                Phone: 555-987-6543<br>
+                Email: john.doe@email.com</p>
+            </div>
+
+            <!-- Billing Information Section -->
+            <div class="order-section">
+                <h3>Billing Information</h3>
+                <p><strong>Billing Address:</strong><br>
+                John Doe<br>
+                123 Main Street<br>
+                New York, NY 12345<br>
+                Phone: 555-123-4567<br>
+                Email: john.doe@email.com</p>
+                <p><strong>Payment Method:</strong> Visa ending in 3456</p>
+            </div>
+
+            <!-- Order Summary Section -->
+            <div class="order-section">
+                <h3>Order Summary</h3>
+                <div class="cart-summary">
+                    <div class="cart-summary-item">
+                        <span>Subtotal:</span>
+                        <span>$1,648.97</span>
+                    </div>
+                    <div class="cart-summary-item">
+                        <span>Delivery Cost:</span>
+                        <span>$0.00 (Free Delivery)</span>
+                    </div>
+                    <div class="cart-summary-item">
+                        <span>Tax (8%):</span>
+                        <span>$131.92</span>
+                    </div>
+                    <div class="cart-summary-item">
+                        <span><strong>Total Paid:</strong></span>
+                        <span><strong>$1,780.89</strong></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tracking Information -->
+            <div class="order-section">
+                <h3>Track Your Order</h3>
+                <p>You will receive a shipping confirmation email with tracking information once your order ships.</p>
+                <p style="color: #667eea;"><strong>Track your order at:</strong> www.techgearstore.com/track</p>
+            </div>
+        </div>
+
+        <!-- Email and Print Form -->
+        <form name="email" action="confirm.html" method="GET">
+            <div class="button-group">
+                <input 
+                    type="button" 
+                    value="📧 Email Confirmation" 
+                    onclick="alert('Order confirmation has been sent to youremail@email.com')"
+                    aria-label="Email order confirmation to your email address">
+                <input 
+                    type="button" 
+                    value="🖨️ Print Order" 
+                    onclick="window.print()"
+                    aria-label="Print order confirmation">
+            </div>
+        </form>
+
+        <div style="text-align: center; margin-top: 2rem; padding: 1.5rem; background-color: #f0f7ff; border-radius: 10px;">
+            <h3 style="color: #667eea;">Thank You for Shopping with TechGear Store!</h3>
+            <p>We appreciate your business and hope you enjoy your new products.</p>
+            <p style="margin-top: 1rem;">
+                <a href="product.html" style="color: #667eea; text-decoration: underline; font-weight: bold;">
+                    Continue Shopping
+                </a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">📘</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">🐦</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">📷</a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@techgearstore.com" style="color: white;">info@techgearstore.com</a></p>
+                <p>Phone: <a href="tel:+19185551234" style="color: white;">+1 (918) 555-1234</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

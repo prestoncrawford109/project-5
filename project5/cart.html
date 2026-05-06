@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - TechGear Store</title>
+    <link rel="stylesheet" href="css/project5.css">
+</head>
+<body>
+    <header>
+        <h1>TechGear Store</h1>
+        <nav aria-label="Main navigation">
+            <a href="product.html">Select Product</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="delivery.html">Delivery</a>
+            <a href="payment.html">Payment</a>
+            <a href="confirm.html">Confirmation</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Your Shopping Cart</h2>
+        
+        <form name="cart" action="delivery.html" method="GET">
+            <div class="cart-items">
+                <!-- Cart Item 1 - Laptop from previous page -->
+                <div class="cart-item">
+                    <img src="images/laptop.png" 
+                         alt="Premium Laptop Pro 15 in space gray color">
+                    <div class="cart-item-details">
+                        <h3>Premium Laptop Pro 15</h3>
+                        <p><strong>Color:</strong> Space Gray</p>
+                        <p><strong>Processor:</strong> Intel Core i7</p>
+                        <p><strong>RAM:</strong> 16GB</p>
+                        <p><strong>Storage:</strong> 512GB SSD</p>
+                        <p><strong>Display:</strong> 15-inch</p>
+                        <p><strong>Graphics:</strong> Dedicated Graphics</p>
+                        <p><strong>Features:</strong> Backlit Keyboard, Touchscreen Display</p>
+                    </div>
+                    <div>
+                        <label for="laptop-quantity">Quantity:</label>
+                        <select id="laptop-quantity" name="laptop-quantity" aria-label="Select quantity for laptop">
+                            <option value="1" selected>1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="cart-item-price">
+                        $1,449.00
+                    </div>
+                </div>
+
+                <!-- Cart Item 2 - Wireless Mouse -->
+                <div class="cart-item">
+                    <img src="images/mouse.png" 
+                         alt="Ergonomic wireless mouse in black">
+                    <div class="cart-item-details">
+                        <h3>Ergonomic Wireless Mouse</h3>
+                        <p><strong>Color:</strong> Black</p>
+                        <p><strong>Connectivity:</strong> Bluetooth 5.0</p>
+                        <p><strong>Battery Life:</strong> Up to 6 months</p>
+                        <p><strong>DPI:</strong> Adjustable up to 4000</p>
+                        <p><strong>Features:</strong> Ergonomic design, Programmable buttons</p>
+                    </div>
+                    <div>
+                        <label for="mouse-quantity">Quantity:</label>
+                        <select id="mouse-quantity" name="mouse-quantity" aria-label="Select quantity for mouse">
+                            <option value="1" selected>1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="cart-item-price">
+                        $79.99
+                    </div>
+                </div>
+
+                <!-- Cart Item 3 - USB-C Hub -->
+                <div class="cart-item">
+                    <img src="images/usbhub.png" 
+                         alt="USB-C multiport hub with various ports">
+                    <div class="cart-item-details">
+                        <h3>Premium USB-C Hub</h3>
+                        <p><strong>Ports:</strong> 7-in-1 Multiport</p>
+                        <p><strong>Includes:</strong> HDMI, USB 3.0 (x3), SD Card Reader, USB-C PD</p>
+                        <p><strong>Resolution:</strong> Supports 4K @ 60Hz</p>
+                        <p><strong>Material:</strong> Aluminum alloy</p>
+                        <p><strong>Compatibility:</strong> Universal USB-C devices</p>
+                    </div>
+                    <div>
+                        <label for="hub-quantity">Quantity:</label>
+                        <select id="hub-quantity" name="hub-quantity" aria-label="Select quantity for USB-C hub">
+                            <option value="1">1</option>
+                            <option value="2" selected>2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <div class="cart-item-price">
+                        $119.98
+                    </div>
+                </div>
+            </div>
+
+            <div class="cart-summary">
+                <div class="cart-summary-item">
+                    <span>Subtotal:</span>
+                    <span>$1,648.97</span>
+                </div>
+                <div class="cart-summary-item">
+                    <span>Estimated Tax (8%):</span>
+                    <span>$131.92</span>
+                </div>
+                <div class="cart-summary-item">
+                    <span>Total:</span>
+                    <span>$1,780.89</span>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <input type="button" value="Update" onclick="alert('Cart updated! Prices recalculated.')" aria-label="Update cart quantities and recalculate">
+                <input type="button" value="Back to Shopping" onclick="window.location.href='product.html'" class="btn-secondary" aria-label="Return to product selection page">
+                <input type="submit" value="Go to Checkout">
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">📘</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">🐦</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">📷</a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@techgearstore.com" style="color: white;">info@techgearstore.com</a></p>
+                <p>Phone: <a href="tel:+19185551234" style="color: white;">+1 (918) 555-1234</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

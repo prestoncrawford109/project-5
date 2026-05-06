@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Product - TechGear Store</title>
+    <link rel="stylesheet" href="css/project5.css">
+</head>
+<body>
+    <header>
+        <h1>TechGear Store</h1>
+        <nav aria-label="Main navigation">
+            <a href="product.html">Select Product</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="delivery.html">Delivery</a>
+            <a href="payment.html">Payment</a>
+            <a href="confirm.html">Confirmation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Find Your Perfect Product</h2>
+            <form name="search" action="product.html" method="GET" class="search-form">
+                <div class="search-container">
+                    <label for="search-input" class="sr-only">Search for products</label>
+                    <input 
+                        type="search" 
+                        id="search-input" 
+                        name="query" 
+                        placeholder="Search for laptops, headphones, accessories..."
+                        aria-label="Search products">
+                </div>
+            </form>
+        </section>
+
+        <section class="product-section">
+            <div class="product-info">
+                <img src="images/laptop.png" 
+                     alt="High-performance laptop with sleek design">
+                <h2>Premium Laptop Pro 15</h2>
+                <p>Experience ultimate performance with our Premium Laptop Pro 15. Featuring cutting edge technology, 
+				stunning display, and powerful processing capabilities. Perfect for professionals, students, and gamers alike. 
+				This laptop combines elegance with functionality, offering exceptional battery life and lightning fast performance.</p>
+                <p><strong>Base Price: $999.00</strong></p>
+            </div>
+
+            <div class="product-selection">
+                <form name="select" action="cart.html" method="GET">
+                    <h3>Customize Your Laptop</h3>
+                    
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="color" class="required">Color</label>
+                            <select id="color" name="color" required aria-required="true">
+                                <option value="">-- Select Color --</option>
+                                <option value="silver">Silver</option>
+                                <option value="space-gray">Space Gray</option>
+                                <option value="midnight-blue">Midnight Blue</option>
+                                <option value="rose-gold">Rose Gold</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="processor" class="required">Processor</label>
+                            <select id="processor" name="processor" required aria-required="true">
+                                <option value="">-- Select Processor --</option>
+                                <option value="i5">Intel Core i5 (+$0)</option>
+                                <option value="i7">Intel Core i7 (+$200)</option>
+                                <option value="i9">Intel Core i9 (+$400)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ram" class="required">RAM</label>
+                            <select id="ram" name="ram" required aria-required="true">
+                                <option value="">-- Select RAM --</option>
+                                <option value="8gb">8GB (+$0)</option>
+                                <option value="16gb">16GB (+$150)</option>
+                                <option value="32gb">32GB (+$350)</option>
+                                <option value="64gb">64GB (+$750)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="storage" class="required">Storage</label>
+                            <select id="storage" name="storage" required aria-required="true">
+                                <option value="">-- Select Storage --</option>
+                                <option value="256gb">256GB SSD (+$0)</option>
+                                <option value="512gb">512GB SSD (+$100)</option>
+                                <option value="1tb">1TB SSD (+$250)</option>
+                                <option value="2tb">2TB SSD (+$550)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="required">Display Size</label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" id="display-13" name="display" value="13-inch" required aria-required="true">
+                                    13-inch (+$0)
+                                </label>
+                                <label>
+                                    <input type="radio" id="display-15" name="display" value="15-inch" checked>
+                                    15-inch (Standard)
+                                </label>
+                                <label>
+                                    <input type="radio" id="display-17" name="display" value="17-inch">
+                                    17-inch (+$200)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="required">Graphics Card</label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" id="gpu-integrated" name="gpu" value="integrated" required aria-required="true">
+                                    Integrated Graphics (+$0)
+                                </label>
+                                <label>
+                                    <input type="radio" id="gpu-dedicated" name="gpu" value="dedicated" checked>
+                                    Dedicated Graphics (+$300)
+                                </label>
+                                <label>
+                                    <input type="radio" id="gpu-pro" name="gpu" value="pro">
+                                    Professional Graphics (+$600)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Additional Features</label>
+                            <div class="checkbox-group">
+                                <label>
+                                    <input type="checkbox" id="touchscreen" name="features" value="touchscreen">
+                                    Touchscreen Display (+$150)
+                                </label>
+                                <label>
+                                    <input type="checkbox" id="backlit-keyboard" name="features" value="backlit-keyboard" checked>
+                                    Backlit Keyboard (Included)
+                                </label>
+                                <label>
+                                    <input type="checkbox" id="fingerprint" name="features" value="fingerprint">
+                                    Fingerprint Reader (+$50)
+                                </label>
+                                <label>
+                                    <input type="checkbox" id="extended-warranty" name="features" value="extended-warranty">
+                                    Extended Warranty 3 Years (+$199)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quantity" class="required">Quantity</label>
+                            <input 
+                                type="number" 
+                                id="quantity" 
+                                name="quantity" 
+                                value="1" 
+                                min="1" 
+                                max="10" 
+                                required
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="notes">Special Instructions</label>
+                            <textarea 
+                                id="notes" 
+                                name="notes" 
+                                rows="4" 
+                                placeholder="Any special requests or gift message..."
+                                aria-label="Special instructions or notes"></textarea>
+                        </div>
+                    </div>
+
+                    <p style="margin: 1rem 0; color: #666;"><em>* Required fields</em></p>
+
+                    <div class="button-group">
+                        <input type="submit" value="Add to Cart">
+                        <input type="reset" value="Cancel">
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">📘</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">🐦</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">📷</a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@techgearstore.com" style="color: white;">info@techgearstore.com</a></p>
+                <p>Phone: <a href="tel:+19185551234" style="color: white;">+1 (918) 555-1234</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Options - TechGear Store</title>
+    <link rel="stylesheet" href="css/project5.css">
+</head>
+<body>
+    <header>
+        <h1>TechGear Store</h1>
+        <nav aria-label="Main navigation">
+            <a href="product.html">Select Product</a>
+            <a href="cart.html">Shopping Cart</a>
+            <a href="delivery.html">Delivery</a>
+            <a href="payment.html">Payment</a>
+            <a href="confirm.html">Confirmation</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Delivery & Shipping Information</h2>
+
+        <!-- Delivery Options Form -->
+        <section class="delivery-options">
+            <h3>Choose Your Delivery Option</h3>
+            <form name="delivery" action="payment.html" method="GET">
+                <div class="radio-group">
+                    <label>
+                        <input 
+                            type="radio" 
+                            id="free-delivery" 
+                            name="delivery-option" 
+                            value="free" 
+                            checked
+                            aria-required="true">
+                        <strong>Free Standard Delivery</strong> (5-7 business days) - FREE (Order over $30)
+                    </label>
+                    <label>
+                        <input 
+                            type="radio" 
+                            id="express-delivery" 
+                            name="delivery-option" 
+                            value="express">
+                        <strong>Express Delivery</strong> (2-3 business days) - $15.99
+                    </label>
+                    <label>
+                        <input 
+                            type="radio" 
+                            id="overnight-delivery" 
+                            name="delivery-option" 
+                            value="overnight">
+                        <strong>Overnight Delivery</strong> (Next business day) - $29.99
+                    </label>
+                </div>
+                <div style="margin-top: 1rem;">
+                    <input type="button" value="Save Delivery Option" onclick="alert('Delivery option saved!')" aria-label="Save selected delivery option">
+                </div>
+            </form>
+        </section>
+
+        <!-- Address Forms Section -->
+        <div class="address-forms">
+            <!-- Billing Address Form -->
+            <div class="address-form">
+                <h3>Billing Address</h3>
+                <form name="billingAddress" action="payment.html" method="GET">
+                    <div class="form-grid">
+                        <div class="form-group-full">
+                            <label for="billing-firstname" class="required">First Name</label>
+                            <input 
+                                type="text" 
+                                id="billing-firstname" 
+                                name="billing-firstname" 
+                                required
+                                placeholder="John"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-lastname" class="required">Last Name</label>
+                            <input 
+                                type="text" 
+                                id="billing-lastname" 
+                                name="billing-lastname" 
+                                required
+                                placeholder="Doe"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-street" class="required">Street Address</label>
+                            <input 
+                                type="text" 
+                                id="billing-street" 
+                                name="billing-street" 
+                                required
+                                placeholder="123 Main Street"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-city" class="required">City</label>
+                            <input 
+                                type="text" 
+                                id="billing-city" 
+                                name="billing-city" 
+                                required
+                                placeholder="Tulsa"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-state" class="required">State</label>
+                            <select id="billing-state" name="billing-state" required aria-required="true">
+                                <option value="">-- Select State --</option>
+                                <option value="OK">Oklahoma</option>
+								<option value="CA">California</option>
+                                <option value="NY">New York</option>
+                                <option value="TX">Texas</option>
+                                <option value="FL">Florida</option>
+                                <option value="IL">Illinois</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-zip" class="required">ZIP Code</label>
+                            <input 
+                                type="text" 
+                                id="billing-zip" 
+                                name="billing-zip" 
+                                required
+                                pattern="[0-9]{5}"
+                                placeholder="12345"
+                                title="Please enter a 5-digit ZIP code"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-email" class="required">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="billing-email" 
+                                name="billing-email" 
+                                required
+                                placeholder="john.doe@email.com"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="billing-phone" class="required">Phone Number</label>
+                            <input 
+                                type="tel" 
+                                id="billing-phone" 
+                                name="billing-phone" 
+                                required
+                                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                placeholder="555-123-4567"
+                                title="Please enter phone in format: 555-123-4567"
+                                aria-required="true">
+                        </div>
+                    </div>
+
+                    <p style="margin: 1rem 0; color: #666;"><em>* Required fields</em></p>
+
+                    <div class="button-group">
+                        <input type="submit" value="Save">
+                        <input type="reset" value="Clear">
+                    </div>
+                </form>
+            </div>
+
+            <!-- Delivery Address Form -->
+            <div class="address-form">
+                <h3>Delivery Address</h3>
+                
+                <div class="checkbox-group" style="margin-bottom: 1rem;">
+                    <label>
+                        <input 
+                            type="checkbox" 
+                            id="same-as-billing" 
+                            name="same-as-billing"
+                            onclick="alert('If checked, delivery address will be same as billing address')">
+                        Same as Billing Address
+                    </label>
+                </div>
+
+                <form name="deliveryAddress" action="payment.html" method="GET">
+                    <div class="form-grid">
+                        <div class="form-group-full">
+                            <label for="delivery-firstname" class="required">First Name</label>
+                            <input 
+                                type="text" 
+                                id="delivery-firstname" 
+                                name="delivery-firstname" 
+                                required
+                                placeholder="John"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-lastname" class="required">Last Name</label>
+                            <input 
+                                type="text" 
+                                id="delivery-lastname" 
+                                name="delivery-lastname" 
+                                required
+                                placeholder="Doe"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-street" class="required">Street Address</label>
+                            <input 
+                                type="text" 
+                                id="delivery-street" 
+                                name="delivery-street" 
+                                required
+                                placeholder="456 Oak Avenue"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-city" class="required">City</label>
+                            <input 
+                                type="text" 
+                                id="delivery-city" 
+                                name="delivery-city" 
+                                required
+                                placeholder="Los Angeles"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-state" class="required">State</label>
+                            <select id="delivery-state" name="delivery-state" required aria-required="true">
+                                <option value="">-- Select State --</option>
+                                <option value="OK">Oklahoma</option>
+								<option value="CA">California</option>
+                                <option value="NY">New York</option>
+                                <option value="TX">Texas</option>
+                                <option value="FL">Florida</option>
+                                <option value="IL">Illinois</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-zip" class="required">ZIP Code</label>
+                            <input 
+                                type="text" 
+                                id="delivery-zip" 
+                                name="delivery-zip" 
+                                required
+                                pattern="[0-9]{5}"
+                                placeholder="90001"
+                                title="Please enter a 5-digit ZIP code"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-email" class="required">Email Address</label>
+                            <input 
+                                type="email" 
+                                id="delivery-email" 
+                                name="delivery-email" 
+                                required
+                                placeholder="john.doe@email.com"
+                                aria-required="true">
+                        </div>
+
+                        <div class="form-group-full">
+                            <label for="delivery-phone" class="required">Phone Number</label>
+                            <input 
+                                type="tel" 
+                                id="delivery-phone" 
+                                name="delivery-phone" 
+                                required
+                                pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                                placeholder="555-987-6543"
+                                title="Please enter phone in format: 555-123-4567"
+                                aria-required="true">
+                        </div>
+                    </div>
+
+                    <p style="margin: 1rem 0; color: #666;"><em>* Required fields</em></p>
+
+                    <div class="button-group">
+                        <input type="submit" value="Save">
+                        <input type="reset" value="Clear">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-icons">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page">📘</a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Twitter page">🐦</a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page">📷</a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:info@techgearstore.com" style="color: white;">info@techgearstore.com</a></p>
+                <p>Phone: <a href="tel:+19185551234" style="color: white;">+1 (918) 555-1234</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
